@@ -1,0 +1,15 @@
+# Derleme çıktıları
+*.exe
+*.o
+*.obj
+*.out
+deney_simulasyonu
+
+# Code::Blocks
+bin/
+obj/
+*.layout
+*.depend
+
+# Test sırasında üretilen çıktılar
+*_cikti.txt
