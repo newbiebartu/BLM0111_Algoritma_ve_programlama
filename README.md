@@ -5,9 +5,9 @@ Bir malzeme mühendisinin laboratuvarda **sekiz farklı malzeme** üzerinde **do
 > Bursa Teknik Üniversitesi · Bilgisayar Mühendisliği
 > Algoritmalar ve Programlama Proje Ödevi · 2026-2027 Güz Dönemi
 
-| Ad Soyad | Öğrenci No | Şube |
-|---|---|---|
-| _Ad Soyad_ | _Numara_ | _Şube_ |
+| Ad Soyad | Öğrenci No |
+|---|---|
+| Bartu Çağlayan | 25360859089 |
 
 ---
 
