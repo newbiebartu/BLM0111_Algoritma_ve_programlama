@@ -164,4 +164,4 @@ Yorum      : ΔT > 0 olduğundan cisim ısı aldı (Q > 0).
 
 ## Yapay zekâ kullanımı
 
-Ödev kuralları gereği belirtilmektedir: Bu projenin kodunun ve README dosyasının hazırlanmasında Anthropic'in **Claude** yapay zekâ asistanından yardım alınmıştır. Kod tarafımızca incelenmiş, test edilmiş ve her bölümü açıklanabilir durumdadır.
+Ödev kuralları gereği belirtilmektedir: Bu projenin kodunun ve README dosyasının hazırlanmasında Anthropic'in **Claude** yapay zekâ asistanından yardım alınmıştır. Kod tarafımca incelenmiş, test edilmiş ve her bölümü açıklanabilir durumdadır.
