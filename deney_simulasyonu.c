@@ -2,8 +2,8 @@
  * ====================================================================
  *  ALGORİTMALAR VE PROGRAMLAMA - PROJE ÖDEVİ (2026-2027 Güz)
  *  Isıl Deney Laboratuvarı Simülasyonu
+ *  Öğrenci: Bartu Çağlayan - 25360859089 (bireysel çalışma)
  * ====================================================================
- *
  *  Ödevin Bölüm 3 kuralları bu dosyada şöyle uygulanır:
  *   - struct kullanılmaz; malzeme bilgileri aynı indisli paralel dizilerde tutulur.
  *   - Dizi elemanlarına yalnızca pointer aritmetiği ile erişilir: *(dizi + i)
@@ -12,7 +12,7 @@
  *     yazdırma bittikten sonra free ile serbest bırakır.
  *   - Negatif olamayan büyüklükler ternary operatör (?:) ile mutlak değere
  *     çevrilir (bu iş için if / abs / fabs kullanılmaz).
- *
+ *  Yapay zekâ: Bu kod Anthropic Claude ile yazılmıştır (ayrıntı: README, rapor 1.3).
  *  Derleme:  gcc -Wall -Wextra -std=c99 -o deney_simulasyonu deney_simulasyonu.c
  */
 
