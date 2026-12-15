@@ -528,7 +528,7 @@ int deney1_IsiMiktari(const char *muhendis, const char *sicil,
 {
     double m, dT;
     double *sonuclar;
-    char girdiler[128], s1[SAYI_METNI], s2[SAYI_METNI];
+    char girdiler[256], s1[SAYI_METNI], s2[SAYI_METNI];
 
     /* 1) Girdiler */
     printf("\n--- Deney 1: Isı Miktarı ---\n");
@@ -595,7 +595,7 @@ int deney2_SicaklikDegisimi(const char *muhendis, const char *sicil,
 {
     double Q, m;
     double *sonuclar;
-    char girdiler[128], s1[SAYI_METNI], s2[SAYI_METNI];
+    char girdiler[256], s1[SAYI_METNI], s2[SAYI_METNI];
 
     printf("\n--- Deney 2: Sıcaklık Değişimi ---\n");
     Q = okuSayi         ("Cisme verilen ısı Q (J)   : ");      /* negatif olabilir */
@@ -656,7 +656,7 @@ int deney3_KutleOlcum(const char *muhendis, const char *sicil,
 {
     double V;
     double *sonuclar;
-    char girdiler[128], s1[SAYI_METNI];
+    char girdiler[256], s1[SAYI_METNI];
 
     printf("\n--- Deney 3: Kütle Ölçüm ---\n");
     V = okuPozitif("Numunenin hacmi V (m³)    : ");
@@ -710,7 +710,7 @@ int deney4_IsiSigasi(const char *muhendis, const char *sicil,
     double *kutleler;     /* ara sonuç: her malzemenin kütlesi */
     double *sonuclar;     /* asıl sonuç: ısı sığası */
     int i, genislikM, genislikC;
-    char girdiler[128], s1[SAYI_METNI];
+    char girdiler[256], s1[SAYI_METNI];
 
     printf("\n--- Deney 4: Isı Sığası ---\n");
     V = okuPozitif("Numunenin hacmi V (m³)    : ");
@@ -773,7 +773,7 @@ int deney5_BoycaUzama(const char *muhendis, const char *sicil,
     double L0, dT, L;
     double *sonuclar;
     int i, genislik;
-    char girdiler[128], s1[SAYI_METNI], s2[SAYI_METNI];
+    char girdiler[256], s1[SAYI_METNI], s2[SAYI_METNI];
 
     printf("\n--- Deney 5: Boyca Uzama ---\n");
     L0 = okuPozitif("Çubuğun ilk boyu L0 (m)   : ");
@@ -839,7 +839,7 @@ int deney6_HacimceGenlesme(const char *muhendis, const char *sicil,
 {
     double V0, dT;
     double *sonuclar;
-    char girdiler[128], s1[SAYI_METNI], s2[SAYI_METNI];
+    char girdiler[256], s1[SAYI_METNI], s2[SAYI_METNI];
 
     printf("\n--- Deney 6: Hacimce Genleşme ---\n");
     V0 = okuPozitif("Cismin ilk hacmi V0 (m³)  : ");
@@ -900,7 +900,7 @@ int deney7_IsiIletimi(const char *muhendis, const char *sicil,
 {
     double A, d, T1, T2;
     double *sonuclar;
-    char girdiler[128], s1[SAYI_METNI], s2[SAYI_METNI], s3[SAYI_METNI], s4[SAYI_METNI];
+    char girdiler[256], s1[SAYI_METNI], s2[SAYI_METNI], s3[SAYI_METNI], s4[SAYI_METNI];
 
     printf("\n--- Deney 7: Isı İletimi ---\n");
     A  = okuPozitif      ("Levhanın alanı A (m²)     : ");
@@ -967,7 +967,7 @@ int deney8_IsiticiSuresi(const char *muhendis, const char *sicil,
     double *sonuclar;
     long long santisaniye, dakika, kalan;
     int i, genislik;
-    char girdiler[128], s1[SAYI_METNI], s2[SAYI_METNI], s3[SAYI_METNI];
+    char girdiler[256], s1[SAYI_METNI], s2[SAYI_METNI], s3[SAYI_METNI];
 
     printf("\n--- Deney 8: Isıtıcı Süresi ---\n");
     m  = okuPozitif       ("Cismin kütlesi m (kg)     : ");
@@ -1044,7 +1044,7 @@ int deney9_IsilDenge(const char *muhendis, const char *sicil,
 {
     double m1, T1, m2, T2;
     double *sonuclar;
-    char girdiler[128], s1[SAYI_METNI], s2[SAYI_METNI], s3[SAYI_METNI], s4[SAYI_METNI];
+    char girdiler[256], s1[SAYI_METNI], s2[SAYI_METNI], s3[SAYI_METNI], s4[SAYI_METNI];
 
     printf("\n--- Deney 9: Isıl Denge (Kalorimetre) ---\n");
     m1 = okuPozitif("Malzeme kütlesi m1 (kg)   : ");

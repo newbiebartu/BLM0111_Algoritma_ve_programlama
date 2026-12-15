@@ -164,4 +164,4 @@ Yorum      : ΔT > 0 olduğundan cisim ısı aldı (Q > 0).
 
 ## Yapay zekâ kullanımı
 
-Ödev kuralları gereği belirtilmektedir: Bu projenin kaynak kodu ve README dosyası Anthropic'in **Claude** (Opus 5.5) yapay zekâ modeliyle, Claude Code uygulaması üzerinden yazılmıştır. Programı kendi bilgisayarımda çalıştırdım, deney değerlerini seçip girdim ve rapordaki ekran görüntülerinin alındığı oturumu kaydettim. Hangi işin yapay zekâ tarafından, hangisinin tarafımca yapıldığı raporun 1.3. bölümünde tablo hâlinde verilmiştir. Teslim edilen kodun içeriğinden sorumluyum.
+Ödev kuralları gereği belirtilmektedir: Bu projenin kaynak kodu ve README dosyası Anthropic'in **Claude** (Opus 5.5) yapay zekâ modeliyle, Claude Code uygulaması üzerinden yazılmıştır. Kod ayrıca Google'ın **Gemini** modeliyle gözden geçirilmiş ve önerdiği derleyici uyarısı düzeltmesi uygulanmıştır. Programı kendi bilgisayarımda çalıştırdım, deney değerlerini seçip girdim ve rapordaki ekran görüntülerinin alındığı oturumu kaydettim. Hangi işin yapay zekâ tarafından, hangisinin tarafımca yapıldığı raporun 1.3. bölümünde tablo hâlinde verilmiştir. Teslim edilen kodun içeriğinden sorumluyum.
